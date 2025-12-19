@@ -1,0 +1,9 @@
+{
+  "$schema": "node_modules/@v-one/canvas/v-builder-config.schema.json",
+  "id": "d3bb7d23-f8bf-44a2-904b-1b5d9817ae45",
+  "icon": "question_mark",
+  "name": "star-rating",
+  "initialValue": {},
+  "version": "0.0.1",
+  "variants": []
+}
