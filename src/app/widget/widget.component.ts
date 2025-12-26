@@ -111,7 +111,7 @@ export class WidgetComponent extends BaseCanvasComponent<Settings, State> implem
         { length: this.settings.maxStars },
         (_, i) => i + 1
       );
-      this.cdr.markForCheck();
+      this.cdr.detectChanges();
     });
 
     // Subscribe to state changes
