@@ -117,7 +117,7 @@ export class WidgetComponent extends BaseCanvasComponent<Settings, State> implem
     // Subscribe to state changes
     this.state$.pipe(takeUntil(this.destroy$)).subscribe(state => {
       this.value = state?.value ?? 0;
-      this.cdr.markForCheck();
+      this.cdr.detectChanges();
     });
 
     // Register setRating action
@@ -182,12 +182,12 @@ export class WidgetComponent extends BaseCanvasComponent<Settings, State> implem
   onStarHover(star: number) {
     if (this.settings.disabled) return;
     this.hoverValue = star;
-    this.cdr.markForCheck();
+    this.cdr.detectChanges();
   }
 
   onStarLeave() {
     this.hoverValue = null;
-    this.cdr.markForCheck();
+    this.cdr.detectChanges();
   }
 
   private updateRating(newValue: number) {
